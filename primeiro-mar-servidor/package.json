@@ -1,0 +1,10 @@
+{
+  "name": "primeiro-mar-servidor",
+  "version": "1.0.0",
+  "description": "Servidor do jogo Primeiro Mar: serve o jogo e sincroniza jogadores por sala (ID).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "UNLICENSED",
+  "private": true
+}

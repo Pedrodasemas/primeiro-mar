@@ -1,0 +1,22 @@
+COLOCAR O PRIMEIRO MAR NA INTERNET (grátis, sem precisar do Claude) - pelo computador
+
+PARTE 1 - GitHub (guarda os arquivos)
+ 1. Crie uma conta em github.com (grátis).
+ 2. Clique em "+" > "New repository". Nome: primeiro-mar. Deixe Public ou Private. Clique em "Create repository".
+ 3. Na página do repositório novo, clique em "uploading an existing file".
+ 4. Extraia o zip e arraste TODOS os arquivos e a pasta "icons" para lá (server.js, index.html, package.json, render.yaml, sw.js, manifest.webmanifest, icons...).
+ 5. Clique em "Commit changes".
+
+PARTE 2 - Render (deixa o jogo no ar)
+ 1. Crie uma conta em render.com (pode entrar com o GitHub).
+ 2. Clique em "New +" > "Web Service" e escolha o repositório primeiro-mar (autorize o acesso se pedir).
+ 3. Confira: Runtime = Node, Build Command = deixe vazio ou "echo sem build", Start Command = node server.js, Instance Type = Free.
+ 4. Clique em "Create Web Service" e espere ficar "Live" (1 a 3 minutos).
+ 5. No topo aparece o endereço, algo como https://primeiro-mar-abcd.onrender.com. Esse é o link do jogo.
+
+PARTE 3 - Jogar
+ - Mande o link para os amigos. Abre em qualquer celular ou computador, sem conta do Claude.
+ - Dentro do jogo: Configurações > Multijogador. Copie o seu ID e passe para os amigos; eles digitam o ID e tocam em Entrar.
+ - O plano grátis do Render "dorme" depois de uns 15 minutos sem ninguém: o primeiro acesso demora cerca de 1 minuto para acordar. Depois fica normal.
+
+Se algo der errado, me mande o print da tela de erro.

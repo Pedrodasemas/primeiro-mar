@@ -1,0 +1,29 @@
+PRIMEIRO MAR - SERVIDOR PRÓPRIO (multijogador sem precisar do Claude)
+
+O que é
+  Um programa pequeno (server.js, sem dependências) que faz duas coisas: entrega o jogo e sincroniza os jogadores.
+  Cada jogador tem um ID de servidor (Configurações > Multijogador). Quem digita o mesmo ID joga junto.
+
+Rodar no seu computador (precisa do Node.js 16 ou mais novo)
+  1) Abra um terminal nesta pasta e rode:   node server.js
+  2) No mesmo computador abra http://localhost:3000
+  3) Amigos na mesma rede Wi-Fi abrem  http://IP-DO-SEU-COMPUTADOR:3000  (ex.: http://192.168.0.10:3000)
+  A porta pode ser trocada com a variável PORT (ex.: PORT=8080 node server.js).
+
+Colocar na internet (qualquer pessoa joga, só com o link)
+  Qualquer hospedagem que rode Node serve (Render, Railway, Fly.io, um VPS...).
+  Render, por exemplo: crie um "Web Service" a partir desta pasta (GitHub), Build Command vazio,
+  Start Command:  node server.js   . Ele dá um endereço https://seu-app.onrender.com : é só abrir.
+  Planos gratuitos "dormem" depois de um tempo sem uso; o primeiro acesso pode demorar alguns segundos.
+
+Jogar com o jogo do Claude (artefato) ou o app instalado em outro lugar
+  Em Configurações > Multijogador > "Endereço do servidor", digite o endereço do seu servidor
+  (ex.: https://seu-app.onrender.com) e toque em Conectar.
+  Se o jogo estiver aberto pelo próprio servidor, ele já conecta sozinho.
+
+Observações
+  - O servidor só sincroniza posição, aparência, nome e chat. Monstros, chefes, baús e Fera Marinha
+    continuam separados para cada jogador.
+  - Até 64 jogadores por ID. Nenhum dado é guardado: ao reiniciar o servidor as salas esvaziam.
+  - O progresso do jogo continua sendo salvo no aparelho de cada jogador.
+  - Sem HTTPS na internet, alguns celulares podem bloquear a conexão; use https (Render/Railway já dão).
